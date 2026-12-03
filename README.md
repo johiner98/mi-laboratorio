@@ -18,3 +18,7 @@ Auditoría de caja negra autorizada sobre una única máquina virtual (VulnHub, 
 Nombre: <tu nombre>
 Curso: Ética del Hacking — 3er corte
 Fecha de entrega: <fecha>
+
+Link video desarrollo de parcial practico 3 corte
+
+https://unidadestecno-my.sharepoint.com/:v:/g/personal/johinermrincon_uts_edu_co/IQBzawBLSNOET4oXTonZz9kwAdjXxNTrW_FC5woZMdsgC_U?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4eVDDc
